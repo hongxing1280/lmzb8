@@ -7,16 +7,16 @@
     // ==============================
     const LINK_CONFIG = {
         lm: {
-            web: "https://pkdmu.com/",
-            app: "https://puxdem.com/"
+            web: "https://www.pkdmu.com/",
+            app: "https://www.yghbsl.com/"
         },
         "6t": {
-            web: "https://puxdem.live/",
-            app: "https://rtuvem.com/"
+            web: "https://www.vunhcr.com/",
+            app: "https://www.wesksf.com/"
         },
         ff: {
-            web: "https://puxdem.com/",
-            app: "https://pkdmu.com/"
+            web: "https://www.pkdmu.com/",
+            app: "https://www.wesksf.com/"
         }
     };
 
