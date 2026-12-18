@@ -26,9 +26,7 @@
     function validateUrl(url) {
         try {
             const parsed = new URL(url);
-
-            return parsed.protocol === "https:" ||
-                   parsed.protocol === "http:";
+            return parsed.protocol === "https:";
         } catch (error) {
             return false;
         }
@@ -44,6 +42,7 @@
 
         buttons.forEach(function (btn) {
             const type = btn.getAttribute("data-link");
+            const target = btn.getAttribute("data-target");
 
             // 获取对应入口配置
             const config = LINK_CONFIG[type];
@@ -52,13 +51,6 @@
                 console.error("未找到入口配置:", type);
                 return;
             }
-
-            // 判断网页或 APP 下载入口
-            const target = btn.classList.contains("btn-app")
-                ? "app"
-                : btn.classList.contains("btn-web")
-                    ? "web"
-                    : null;
 
             if (!target) {
                 return;

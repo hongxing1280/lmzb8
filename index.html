@@ -3,19 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a1e3d">
     <title>龙门直播 - 高清赛事直播与热门游戏互动平台</title>
-<!-- SEO Meta Tags Round 1 -->
-<meta name="description" content="龙门直播专注于足球、篮球、电竞等热门赛事资讯与高清直播服务，汇集赛事赛程、实时比分、赛事动态及比赛直播链接，24小时更新精彩体育内容，为广大体育爱好者提供便捷、全面的一站式体育赛事服务。">
-<meta name="keywords" content="龙门直播,龙门体育,龙门直播nba,龙门高清体育直播">
-<meta name="author" content="龙门直播 - 高清赛事直播与热门游戏互动平台">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<link rel="canonical" href="https://www.lmzb8.com">
-<script src="/js/redirect.js"></script>
-<!-- Baidu SEO Meta Round 1 -->
-<meta name="baiduspider" content="index, follow">
-<meta name="baidu-site-verification" content="">
-<!-- 百度主动推送：请将 content 替换为您的百度推送 token -->
-<meta name="baidu-push-token" content="">
+    <meta name="description" content="龙门直播专注于足球、篮球、电竞等热门赛事资讯与高清直播服务，汇集赛事赛程、实时比分、赛事动态及比赛直播链接，24小时更新精彩体育内容，为广大体育爱好者提供便捷、全面的一站式体育赛事服务。">
+    <meta name="keywords" content="龙门直播,龙门体育,龙门直播nba,龙门高清体育直播">
+    <meta name="author" content="龙门直播 - 高清赛事直播与热门游戏互动平台">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://www.lmzb8.com/">
+    <link rel="preload" href="images/lm.jpg" as="image" fetchpriority="high">
+    <script src="js/redirect.js" defer></script>
+    <meta name="baiduspider" content="index, follow">
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         html, body {
@@ -89,6 +86,8 @@
             width: 100%;
             height: auto;
             vertical-align: top;
+            aspect-ratio: 1672 / 941;
+            object-fit: cover;
         }
 
         .card-actions {
@@ -129,6 +128,13 @@
                 0 2px 6px rgba(224, 166, 26, 0.3);
         }
         .btn:active { filter: brightness(0.96); transform: translateY(1px); }
+        .btn:focus-visible {
+            outline: 3px solid #fff;
+            outline-offset: 2px;
+        }
+        @media (hover: hover) {
+            .btn:hover { filter: brightness(1.05); }
+        }
 
         .footer {
             max-width: 760px;
@@ -162,34 +168,34 @@
         <!-- 1. 6T -->
         <article class="card featured">
             <div class="card-media">
-                <img src="../images/lm.jpg" alt="龙门直播" width="843" height="473" loading="eager" decoding="async">
+                <img src="images/lm.jpg" alt="龙门直播" width="1672" height="941" loading="eager" fetchpriority="high" decoding="async">
             </div>
             <div class="card-actions">
-                <a class="btn btn-web" href="#" data-link="lm" target="_blank" rel="noopener noreferrer">进入网页</a>
-                <a class="btn btn-app" href="#" data-link="lm" target="_blank" rel="noopener noreferrer">APP下载</a>
+                <a class="btn btn-web" href="#" data-link="lm" data-target="web" aria-label="打开龙门直播网页">进入网页</a>
+                <a class="btn btn-app" href="#" data-link="lm" data-target="app" aria-label="下载龙门直播APP">APP下载</a>
             </div>
         </article>
 
         <div class="bottom-row">
 
-              <!-- 2. PG1 -->
+              <!-- 2. 6T体育 -->
               <article class="card sm">
                 <div class="card-media">
-                    <img src="../images/6t.jpg" alt="6t体育" width="800" height="450" loading="lazy" decoding="async">
+                    <img src="images/6t.jpg" alt="6T体育" width="1672" height="941" loading="lazy" decoding="async">
                 </div>
                 <div class="card-actions">
-                    <a class="btn btn-web" href="#" data-link="6t" target="_blank" rel="noopener noreferrer">进入网页</a>
-                    <a class="btn btn-app" href="#" data-link="6t" target="_blank" rel="noopener noreferrer">APP下载</a>
+                    <a class="btn btn-web" href="#" data-link="6t" data-target="web" aria-label="打开6T体育网页">进入网页</a>
+                    <a class="btn btn-app" href="#" data-link="6t" data-target="app" aria-label="下载6T体育APP">APP下载</a>
                 </div>
             </article>
-            <!-- 3. PG2 -->
+            <!-- 3. FF电竞 -->
             <article class="card sm">
                 <div class="card-media">
-                    <img src="../images/ff.jpg" alt="ff电子" width="800" height="449" loading="lazy" decoding="async">
+                    <img src="images/ff.jpg" alt="FF电竞" width="1672" height="941" loading="lazy" decoding="async">
                 </div>
                 <div class="card-actions">
-                    <a class="btn btn-web" href="#" data-link="ff" target="_blank" rel="noopener noreferrer">进入网页</a>
-                    <a class="btn btn-app" href="#" data-link="ff" target="_blank" rel="noopener noreferrer">APP下载</a>
+                    <a class="btn btn-web" href="#" data-link="ff" data-target="web" aria-label="打开FF电竞网页">进入网页</a>
+                    <a class="btn btn-app" href="#" data-link="ff" data-target="app" aria-label="下载FF电竞APP">APP下载</a>
                 </div>
             </article>
 
@@ -207,6 +213,7 @@ var _hmt = _hmt || [];
 (function() {
   var hm = document.createElement("script");
   hm.src = "https://hm.baidu.com/hm.js?69728852a46ffdd31ed85297b04c9af6";
+  hm.async = true;
   var s = document.getElementsByTagName("script")[0]; 
   s.parentNode.insertBefore(hm, s);
 })();
