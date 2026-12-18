@@ -99,26 +99,48 @@
         }
 
         .card-address {
-            text-align: center;
-            padding: 10px 10px 12px;
-            font-size: 14px;
-            font-weight: 500;
+            padding: 0 10px 10px;
+            background: #0a1e3d;
+        }
+        .btn-address {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            width: 100%;
+            height: 46px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: #ffffff;
+            background: linear-gradient(180deg, #b8292f 0%, #961b20 50%, #731115 100%);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.25),
+                0 2px 8px rgba(0, 0, 0, 0.4);
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+        .btn-address span {
+            font-size: 17px;
+            font-weight: 900;
+            color: #ffffff;
             letter-spacing: 0.04em;
-            color: rgba(255, 255, 255, 0.85);
-            background: #071628;
-            border-top: 1px solid rgba(212, 168, 75, 0.25);
         }
-        .card-address a {
-            color: #f5c344;
-            font-weight: 700;
-            transition: opacity 0.2s, filter 0.2s;
+        .btn-address:active {
+            filter: brightness(0.92);
+            transform: translateY(1px);
         }
-        .card-address a:hover {
-            text-decoration: underline;
-            filter: brightness(1.1);
+        .btn-address:focus-visible {
+            outline: 3px solid #fff;
+            outline-offset: 2px;
         }
-        .card-address a:active {
-            opacity: 0.8;
+        @media (hover: hover) {
+            .btn-address:hover {
+                filter: brightness(1.1);
+            }
         }
 
         .btn {
@@ -198,7 +220,9 @@
                 <a class="btn btn-app" href="#" data-link="lm" data-target="app">APP下载</a>
             </div>
             <div class="card-address">
-                永久地址：<a href="https://www.lmzb8.com/" target="_blank" rel="noopener noreferrer">lmzb8.com</a>
+                <a class="btn-address" href="https://www.lmzb8.com/" target="_blank" rel="noopener noreferrer">
+                    永久地址：<span>lmzb8.com</span>
+                </a>
             </div>
         </article>
 
